@@ -127,7 +127,7 @@ services:
   # Scheduler (zyklisch via --time-limit; restart-Policy statt Autoheal)
   # ========================================
   scheduler:
-    image: ghcr.io/shopware/docker-base:8.4-fpm
+    image: ghcr.io/shopware/docker-base:8.5-fpm
     container_name: ${COMPOSE_PROJECT_NAME}-scheduler
     restart: unless-stopped
     working_dir: /var/www/html
@@ -160,7 +160,7 @@ services:
   # zyklisch via --time-limit; restart-Policy statt Autoheal
   # ========================================
   worker:
-    image: ghcr.io/shopware/docker-base:8.4-fpm
+    image: ghcr.io/shopware/docker-base:8.5-fpm
     container_name: ${COMPOSE_PROJECT_NAME}-worker
     restart: unless-stopped
     working_dir: /var/www/html
